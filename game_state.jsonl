@@ -1,16 +1,3 @@
-{"timestamp": "09:28:35.426", "elapsed_s": 0, "frame": 60, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.426", "elapsed_s": 0, "frame": 120, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.427", "elapsed_s": 0, "frame": 180, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.427", "elapsed_s": 0, "frame": 240, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.427", "elapsed_s": 0, "frame": 300, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.427", "elapsed_s": 0, "frame": 360, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.427", "elapsed_s": 0, "frame": 420, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.427", "elapsed_s": 0, "frame": 480, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.427", "elapsed_s": 0, "frame": 540, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.427", "elapsed_s": 0, "frame": 600, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.427", "elapsed_s": 0, "frame": 660, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.427", "elapsed_s": 0, "frame": 720, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.427", "elapsed_s": 0, "frame": 780, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.427", "elapsed_s": 0, "frame": 840, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.428", "elapsed_s": 0, "frame": 900, "screen_size": [1280, 720]}
-{"timestamp": "09:28:35.428", "elapsed_s": 0, "frame": 960, "screen_size": [1280, 720]}
+{"timestamp": "10:33:33.619", "elapsed_s": 1, "frame": 60, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [658.65, 373.53], "vel": [0.0, 0.0], "rad": 20, "rot": -74.1}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [658.65, 373.53], "vel": [0.0, 0.0], "rad": 20, "rot": -74.1}]}}
+{"timestamp": "10:33:34.595", "elapsed_s": 2, "frame": 120, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [706.47, 350.62], "vel": [0.0, 0.0], "rad": 20, "rot": -89.7}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [706.47, 350.62], "vel": [0.0, 0.0], "rad": 20, "rot": -89.7}]}}
+{"timestamp": "10:33:35.574", "elapsed_s": 2, "frame": 180, "screen_size": [1280, 720], "updatable": {"count": 1, "sprites": [{"type": "Player", "pos": [706.47, 350.62], "vel": [0.0, 0.0], "rad": 20, "rot": 8.1}]}, "drawable": {"count": 1, "sprites": [{"type": "Player", "pos": [706.47, 350.62], "vel": [0.0, 0.0], "rad": 20, "rot": 8.1}]}}
