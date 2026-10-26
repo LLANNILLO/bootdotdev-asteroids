@@ -10,3 +10,5 @@ wheels/
 .venv
 
 game_events.jsonl
+
+.atl
